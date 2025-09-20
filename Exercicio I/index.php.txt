@@ -1,0 +1,21 @@
+<?php
+
+        $frutas = array();
+
+        for($i = 1; $i <= 5; $i++){
+            
+            $fruta = readline("Digite a fruta $i: ");
+            $frutas[] = $fruta; 
+        }
+
+        sort($frutas);
+
+        echo "Frutas em ordem alfabética: \n";
+        echo"------------------------------------------------- \n";
+
+        foreach($frutas as $fruta){
+            echo "$fruta\n";
+        }
+
+
+?>

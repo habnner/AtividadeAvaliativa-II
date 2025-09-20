@@ -1,0 +1,26 @@
+<?php
+function cel_fah($celsius){
+    
+    return ($celsius * 1.8) + 32;
+}
+function fah_cel($fahrenheit){
+    
+    return ($fahrenheit - 32) * 5/9;
+}
+echo"Digite a temperatura atual: ";
+$temp = fgets(STDIN);
+
+echo"Digite a escala que está, c para Celsius e f para farenheit: ";
+$escala = trim(fgets(STDIN));
+
+if($escala == 'c'){
+   $resultado = cel_fah($temp);
+   echo"$temp C° corresponde a $resultado F°";
+} else if($escala == 'f'){
+    $resultado = fah_cel($temp);
+    echo"$temp F° corresponde a $resultado C°\n";
+} else {
+    echo"Digiite apenas c ou f em minusculo! ";
+}
+
+?>

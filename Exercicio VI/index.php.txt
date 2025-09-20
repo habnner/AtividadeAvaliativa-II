@@ -1,0 +1,44 @@
+<?php
+function area_quadrado($lado){
+     
+    return $lado * $lado; 
+}
+function area_retangulo($base, $altura){
+    
+    return $base * $altura;
+}
+function area_circulo($raio){
+    
+    return pi() * pow($raio,2);
+}
+echo"Digite a figura que deseja\n";
+echo" 1 para Quadrado\n";
+echo" 2 para Retangulo\n";
+echo" 3 para Circulo\n";
+$escolha= fgets(STDIN);
+
+switch($escolha){
+    case 1: echo"Digite o valor do lado: ";
+    $lado = trim (fgets(STDIN));
+    $resultado = area_quadrado($lado);
+    echo"A area do Quadrado corresponde a $resultado\n";
+    break;
+    
+    case 2: echo"Digite o valor da base: ";
+    $base = trim (fgets(STDIN));
+    echo"Digite o valor da altura: ";
+    $altura = trim (fgets(STDIN));
+    $resultado = area_retangulo($base, $altura);
+    echo"A area do retangulo corresponde a $resultado\n";
+    break;
+    
+    case 3: echo"Digite o valor do raio: ";
+    $raio = trim (fgets(STDIN));
+    $resultado = area_circulo($raio);
+    echo"A area do circulo corresponde a $resultado\n";
+    break;
+    
+    default: echo"Opção inválida. escolha alguma das opções acima";
+    break;
+}
+?>
